@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./src/css/style.css">
+
+    <title>rozetka</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Renat Shop</h1>
+        <a href=""></a>
+        <a href=""></a>
+    </header>
+
+        <template>
+            <div class="cardProduct">
+                <div class="headerCard">
+                    <p class="top">ТОП ПРОДАЖІВ</p>
+                    <img class="favorite" src="./src/img/heart.png" alt="favorite">
+                </div>
+                <div class="imgArea">
+                    <a href="#">
+                        <img class="" src="{{img}}" alt="product">
+                    </a>
+                </div>
+
+                <div class="textArea">
+                    <div class="productInfo">
+                        <h4>{{productName}}</h4>
+                        {{{star}}}
+                        <p>{{price}}</p>
+                    </div>
+                    <img src="./src/img/png-klev-club-assm-p-korzina-dlya-pokupok-png-23.png" alt="bine">
+                </div>
+
+            </div>
+
+        </template>
+
+        <div class="containerPro" id="containerCards">
+
+        </div>
+
+        <script src="./src/js/mustache.min.js"></script>
+        <script src="./src/js/main.js"></script>
+        
+    <footer>
+
+    </footer>
+</body>
+
+</html>
